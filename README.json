@@ -19,7 +19,7 @@
             "open_issues": 1,
             "owner": "knightnemo",
             "repo": "Awesome-World-Models",
-            "stars": 3548,
+            "stars": 3549,
             "topics": [
               "awesome-list",
               "dynamical-systems",
@@ -78,7 +78,7 @@
             "open_issues": 2,
             "owner": "leofan90",
             "repo": "Awesome-World-Models",
-            "stars": 2066,
+            "stars": 2067,
             "topics": [
               "artificial-intelligence",
               "autonomous-driving",
@@ -173,7 +173,7 @@
             "open_issues": 2,
             "owner": "gracezhao1997",
             "repo": "Awesome-Video-World-Models-with-AR-Diffusion",
-            "stars": 721,
+            "stars": 720,
             "topics": [
               "ar-diffusion",
               "autoregressive",
@@ -224,7 +224,7 @@
             "open_issues": 47,
             "owner": "SkyworkAI",
             "repo": "Matrix-Game",
-            "stars": 2997,
+            "stars": 3001,
             "topics": [
               "genie",
               "interactive-video",
@@ -254,7 +254,7 @@
             "open_issues": 58,
             "owner": "galilai-group",
             "repo": "stable-worldmodel",
-            "stars": 2324,
+            "stars": 2323,
             "topics": [
               "deep-learning",
               "jepa",
@@ -400,7 +400,7 @@
             "open_issues": 138,
             "owner": "NVlabs",
             "repo": "Sana",
-            "stars": 9915,
+            "stars": 9916,
             "topics": [
               "diffusion",
               "dit",
@@ -467,7 +467,7 @@
             "open_issues": 17,
             "owner": "Tencent-Hunyuan",
             "repo": "HY-World-2.0",
-            "stars": 2914,
+            "stars": 2917,
             "topics": [
               "3d",
               "ai",
@@ -492,7 +492,7 @@
             "open_issues": 5,
             "owner": "AMAP-ML",
             "repo": "DreamX-World",
-            "stars": 790,
+            "stars": 789,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:18.115Z"
@@ -513,7 +513,7 @@
             "open_issues": 30,
             "owner": "nv-tlabs",
             "repo": "lyra",
-            "stars": 2901,
+            "stars": 2899,
             "topics": [
               "3d",
               "diffusion",
@@ -636,7 +636,7 @@
             "open_issues": 1,
             "owner": "naver-ai",
             "repo": "seoul-world-model",
-            "stars": 762,
+            "stars": 763,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:18.115Z"
@@ -768,7 +768,7 @@
             "id": 1161285612,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T04:08:42Z",
+            "last_commit": "2026-11-27T23:04:28Z",
             "open_issues": 2,
             "owner": "solaris-wm",
             "repo": "solaris",
@@ -886,7 +886,7 @@
             "open_issues": 7,
             "owner": "NVlabs",
             "repo": "PointWorld",
-            "stars": 579,
+            "stars": 578,
             "topics": [
               "robot-manipulation",
               "spatial-intelligence",
@@ -1091,7 +1091,7 @@
             "open_issues": 17,
             "owner": "Robert-gyj",
             "repo": "Ctrl-World",
-            "stars": 588,
+            "stars": 587,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:18.115Z"
@@ -1133,7 +1133,7 @@
             "open_issues": 47,
             "owner": "SkyworkAI",
             "repo": "Matrix-Game",
-            "stars": 2997,
+            "stars": 3001,
             "topics": [
               "genie",
               "interactive-video",
@@ -1179,7 +1179,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:10:14.476Z",
+    "last_updated": "2026-11-28T17:47:47.437Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of research and projects on world models",
