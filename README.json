@@ -19,7 +19,7 @@
             "open_issues": 1,
             "owner": "knightnemo",
             "repo": "Awesome-World-Models",
-            "stars": 3549,
+            "stars": 3550,
             "topics": [
               "awesome-list",
               "dynamical-systems",
@@ -75,10 +75,10 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-25T02:12:24Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "leofan90",
             "repo": "Awesome-World-Models",
-            "stars": 2067,
+            "stars": 2069,
             "topics": [
               "artificial-intelligence",
               "autonomous-driving",
@@ -142,7 +142,7 @@
             "open_issues": 1,
             "owner": "simchowitzlabpublic",
             "repo": "nano-world-model",
-            "stars": 775,
+            "stars": 776,
             "topics": [
               "diffusion-forcing",
               "diffusion-models",
@@ -224,7 +224,7 @@
             "open_issues": 47,
             "owner": "SkyworkAI",
             "repo": "Matrix-Game",
-            "stars": 3004,
+            "stars": 3009,
             "topics": [
               "genie",
               "interactive-video",
@@ -254,7 +254,7 @@
             "open_issues": 58,
             "owner": "galilai-group",
             "repo": "stable-worldmodel",
-            "stars": 2328,
+            "stars": 2327,
             "topics": [
               "deep-learning",
               "jepa",
@@ -281,7 +281,7 @@
             "open_issues": 6,
             "owner": "OpenDCAI",
             "repo": "OpenWorldLib",
-            "stars": 894,
+            "stars": 895,
             "topics": [
               "3d-scene-generation",
               "awesome-world-model",
@@ -337,7 +337,7 @@
             "open_issues": 1,
             "owner": "AMAP-ML",
             "repo": "Omni-WorldBench",
-            "stars": 109,
+            "stars": 108,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:18.115Z"
@@ -396,11 +396,11 @@
             "id": 871368615,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T14:24:24Z",
-            "open_issues": 138,
+            "last_commit": "2026-11-30T16:27:35Z",
+            "open_issues": 137,
             "owner": "NVlabs",
             "repo": "Sana",
-            "stars": 9919,
+            "stars": 9932,
             "topics": [
               "diffusion",
               "dit",
@@ -467,7 +467,7 @@
             "open_issues": 17,
             "owner": "Tencent-Hunyuan",
             "repo": "HY-World-2.0",
-            "stars": 2921,
+            "stars": 2925,
             "topics": [
               "3d",
               "ai",
@@ -513,7 +513,7 @@
             "open_issues": 30,
             "owner": "nv-tlabs",
             "repo": "lyra",
-            "stars": 2900,
+            "stars": 2947,
             "topics": [
               "3d",
               "diffusion",
@@ -636,7 +636,7 @@
             "open_issues": 1,
             "owner": "naver-ai",
             "repo": "seoul-world-model",
-            "stars": 765,
+            "stars": 766,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:18.115Z"
@@ -657,7 +657,7 @@
             "open_issues": 56,
             "owner": "lucas-maes",
             "repo": "le-wm",
-            "stars": 4677,
+            "stars": 4681,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:18.115Z"
@@ -699,7 +699,7 @@
             "open_issues": 10,
             "owner": "inspatio",
             "repo": "worldfm",
-            "stars": 838,
+            "stars": 837,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:18.115Z"
@@ -741,7 +741,7 @@
             "open_issues": 0,
             "owner": "taldatech",
             "repo": "lpwm",
-            "stars": 148,
+            "stars": 147,
             "topics": [
               "keypoints",
               "object-centric",
@@ -772,7 +772,7 @@
             "open_issues": 2,
             "owner": "solaris-wm",
             "repo": "solaris",
-            "stars": 233,
+            "stars": 234,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:18.115Z"
@@ -886,7 +886,7 @@
             "open_issues": 7,
             "owner": "NVlabs",
             "repo": "PointWorld",
-            "stars": 578,
+            "stars": 579,
             "topics": [
               "robot-manipulation",
               "spatial-intelligence",
@@ -911,7 +911,7 @@
             "open_issues": 29,
             "owner": "Tencent-Hunyuan",
             "repo": "HY-WorldPlay",
-            "stars": 1637,
+            "stars": 1636,
             "topics": [
               "3d",
               "hunyuan",
@@ -940,7 +940,7 @@
             "open_issues": 12,
             "owner": "SimWorld-AI",
             "repo": "SimWorld",
-            "stars": 825,
+            "stars": 826,
             "topics": [
               "agent",
               "navigation",
@@ -1133,7 +1133,7 @@
             "open_issues": 47,
             "owner": "SkyworkAI",
             "repo": "Matrix-Game",
-            "stars": 3004,
+            "stars": 3009,
             "topics": [
               "genie",
               "interactive-video",
@@ -1163,7 +1163,7 @@
             "open_issues": 18,
             "owner": "stdstu12",
             "repo": "YUME",
-            "stars": 691,
+            "stars": 690,
             "topics": [
               "image-to-video",
               "interactive-generation",
@@ -1179,7 +1179,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:16:55.879Z",
+    "last_updated": "2026-11-30T22:52:57.535Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of research and projects on world models",
